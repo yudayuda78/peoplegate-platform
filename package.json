@@ -1,0 +1,15 @@
+{
+  "name": "peoplegate",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PeopleGate is a modern employee management system that helps companies organize staff data, track attendance, manage leave, and streamline HR operations in one simple, efficient platform.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "yuda",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
